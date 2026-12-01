@@ -1,7 +1,7 @@
 # Upptime config for the YGGR public status page.
 # Docs: https://upptime.js.org/docs/configuration
-# Context: ADR-004 in ambushhere/yggr-compute (docs/adr/ADR-004-public-status-page.md).
-owner: ambushhere
+# Context: ADR-004 in yggr-io/yggr-compute (docs/adr/ADR-004-public-status-page.md).
+owner: yggr-io
 repo: yggr-status
 
 # Upptime opens a GitHub issue when a site goes down and assigns it here.
@@ -31,7 +31,7 @@ sites:
 
 status-website:
   # Phase 1 (until status.yggr.io CNAME exists at GoDaddy): served at
-  # https://ambushhere.github.io/yggr-status/ via baseUrl.
+  # https://yggr-io.github.io/yggr-status/ via baseUrl.
   # Phase 2 (after DNS): remove baseUrl, uncomment cname.
   # cname: status.yggr.io
   baseUrl: /yggr-status
