@@ -30,11 +30,8 @@ sites:
   #   url: https://chat.yggr.io/api/v1/server_settings
 
 status-website:
-  # Phase 1 (until status.yggr.io CNAME exists at GoDaddy): served at
-  # https://yggr-io.github.io/yggr-status/ via baseUrl.
-  # Phase 2 (after DNS): remove baseUrl, uncomment cname.
-  # cname: status.yggr.io
-  baseUrl: /yggr-status
+  # Served at https://status.yggr.io (CNAME at GoDaddy, added 09.12.2026).
+  cname: status.yggr.io
   name: YGGR Status
   introTitle: "**YGGR Compute** service status"
   introMessage: >-
